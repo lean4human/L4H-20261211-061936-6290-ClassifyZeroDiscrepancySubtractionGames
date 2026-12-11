@@ -9,5 +9,36 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-061936-6290-ClassifyZeroDiscrepancySubtractionGames",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Classify the nonempty subtraction sets $S\\subseteq\\mathbb{Z}_{>0}$ for which the two players' ordered payoffs agree under friendly and antagonistic tie-breaking at every initial heap. The class to determine is\n$$\\left\\{S\\subseteq\\mathbb{Z}_{>0}:S\\ne\\varnothing,\\ \\forall h\\in\\mathbb{Z}_{\\ge 0},\\ o^{\\mathrm{FvF}}_S(h)=o^{\\mathrm{AvA}}_S(h)\\right\\}.$$\n\nThe Lean target asks for an effective criterion for this class. Find a computable function $B\\colon\\mathbb{Z}_{\\ge 0}\\to\\mathbb{Z}_{\\ge 0}$ with $B(m)\\ge m$ for every $m$, such that the following test is necessary and sufficient for membership. For every nonnegative integer $H$, put $T_H=S\\cap\\{1,\\ldots,H\\}$ and $m_H=\\max(T_H\\cup\\{0\\})$. Check\n$$o^{\\mathrm{FvF}}_{T_H}(h)=o^{\\mathrm{AvA}}_{T_H}(h)\\qquad\\text{for all }0\\le h\\le\\min\\{H,B(m_H)\\}.$$\nIn particular, for a finite nonempty rule set with maximum $m$, this criterion amounts to a single finite test on $S$ through heap $B(m)$.",
+          "title": "Which subtraction games have zero discrepancy under both tie-breaking conventions?",
+          "value": "The problem asks exactly when the secondary preference over the opponent's payoff has no effect on either player's equilibrium payoff, uniformly over the initial heap."
+        },
+        "zh": {
+          "statement": "刻画所有非空减法集 $S\\subseteq\\mathbb{Z}_{>0}$，使双方采用友善裁决和双方采用对抗裁决时，在每个初始堆上的有序收益对都相同。所求类别为\n$$\\left\\{S\\subseteq\\mathbb{Z}_{>0}:S\\ne\\varnothing,\\ \\forall h\\in\\mathbb{Z}_{\\ge 0},\\ o^{\\mathrm{FvF}}_S(h)=o^{\\mathrm{AvA}}_S(h)\\right\\}.$$\n\nLean 目标要求给出这一类别的有效判据。求一个可计算函数 $B\\colon\\mathbb{Z}_{\\ge 0}\\to\\mathbb{Z}_{\\ge 0}$，满足对每个 $m$ 都有 $B(m)\\ge m$，使得下述检验是归入该类的充要条件。对每个非负整数 $H$，令 $T_H=S\\cap\\{1,\\ldots,H\\}$，$m_H=\\max(T_H\\cup\\{0\\})$，并检验\n$$o^{\\mathrm{FvF}}_{T_H}(h)=o^{\\mathrm{AvA}}_{T_H}(h)\\qquad\\text{对所有 }0\\le h\\le\\min\\{H,B(m_H)\\}.$$\n特别地，对最大元素为 $m$ 的有限非空规则集，只需以 $S$ 为规则集检验至堆大小 $B(m)$。",
+          "title": "刻画友善与对抗裁决下零差异的减法游戏",
+          "value": "本题要求确定哪些规则集能使双方对对手收益的次级偏好在每个初始堆上都不改变任何一名玩家的均衡收益。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Anjali Bhagat",
+          "Tanmay Kulkarni",
+          "Urban Larsson",
+          "Divya Murali"
+        ],
+        "locator": "Section Six, Problem Four, page thirteen. Section One, subsection One, page three defines the discrepancy. Section Two, Definition Two, pages four and five defines the outcome.",
+        "path": "README.md",
+        "prior_credit": "Bhagat, Kulkarni, Larsson, and Murali posed the classification. Their Proposition Ten proves that the dominant two-move rule sets belong to the class.",
+        "revision": "e5ac9433be48c08a68e37039c04f6d3d27b4247e",
+        "sha256": "5a8300c5fc976cb6e6beed949142837c8b27eddcd7b5beadc51ec97494fdf824"
+      },
+      "state": "preparing",
+      "target_digest": "ac8128cc5a77752b1ccbff96cd3c597de224590aa79e80c0eb27384ad9b67856"
+    }
+  }
 }
